@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://changsineng.github.io/sitemap.xml
